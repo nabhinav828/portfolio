@@ -25,7 +25,7 @@ Update your content in:
 ## Firebase Hosting (setup)
 
 1. Create a Firebase project in the Firebase console.
-2. Replace `REPLACE_WITH_YOUR_FIREBASE_PROJECT_ID` in `.firebaserc` with your project id.
+2. Replace `REPLACE_WITH_YOUR_FIREBASE_PROJECT_ID` in `.firebaserc` with your project id..
 3. Install Firebase CLI and log in:
 
 ```bash
