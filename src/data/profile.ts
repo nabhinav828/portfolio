@@ -125,6 +125,24 @@ export const profile: Profile = {
         github: 'https://github.com/nabhinav828/full-stack-ml-churn-prediction-application',
       },
     },
+    {
+      name: 'FlashEvent: High-Concurrency Distributed Ticketing Engine',
+      description:
+        'Designed a distributed microservices system capable of handling "thundering herd" traffic spikes (10k+ req/sec) for flash sales without overbooking. The system solves critical concurrency challenges by replacing standard database locking with Redis Lua scripting for atomic, non-blocking inventory management. It utilizes the Saga Pattern (Choreography) to manage distributed transactions across isolated inventory and payment services, ensuring eventual consistency even during service failures.',      
+      tech: ["Java 21", "Spring Boot 3.4", "Virtual Threads", "PostgreSQL", "Redis", "Apache Kafka", "Docker Compose", "Testcontainers", "K6", "OpenTelemetry", "Zipkin"],
+      links: {
+        github: 'https://github.com/nabhinav828/FlashEvent',
+      },
+    },
+    {
+      name: 'CineStream: High-Performance Streaming Interface',
+      description:
+        'Engineered a production-grade streaming UI that prioritizes Core Web Vitals and perceived performance. The application features a custom horizontal virtualization engine to render heavy media lists at 60fps by only mounting visible DOM nodes. It implements Next.js Intercepting Routes to allow modal-based navigation that preserves deep-linking capabilities (URL updates without page reloads). Additionally, it uses Optimistic UI patterns to provide instant feedback for user actions like "Add to Watchlist" before server confirmation.',
+      tech: ["Next.js 15", "TypeScript", "React Server Components", "Tailwind CSS", "Framer Motion", "Zustand", "TanStack Query", "React Virtual", "Radix UI", "Axios"],
+      links: {
+        github: 'https://github.com/nabhinav828/CineStream',
+      },
+    },
   ],
   education: [
     {
